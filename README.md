@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Abhishek John Philip</h1>
 <h3 align="center">A passionate frontend developer from India</h3>
 
-- 🌱 I’m currently learning **Reactjs, Nodejs**
+- 🌱 I’m currently learning **Reactjs, Nodejs, NextJs, AI**
 
 - 👨‍💻 All of my projects are available at [https://abhishekjohnphilip-portfolio.netlify.app/](https://abhishekjohnphilip-portfolio.netlify.app/)
 
